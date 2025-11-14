@@ -1,5 +1,4 @@
 # Ahmed-Nafrawy.github.io
-readme-master-template
 # Ahmed — Pharmacist · Full-Stack Developer
 
 Hi — I'm Ahmed. I blend pharmacy experience with production-grade web development to build healthcare tools that actually help people.
